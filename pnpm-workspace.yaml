@@ -3,7 +3,7 @@ onlyBuiltDependencies:
   - esbuild
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
-  vite-plus: 1.7.0
+  vite-plus: 1.8.0
 overrides:
   vite@*: "catalog:"
   # ws <8.23.0 has GHSA-37g9-w4hg-h9qr (high). Pulled in by vite-plus > @vitest/browser.
